@@ -1,3 +1,7 @@
 zk\Application.class
-zk\VerifyController.class
-zk\ZkRequest.class
+zk\entity\UserEntity.class
+zk\repository\NullifierRepo.class
+zk\controller\VerifyController.class
+zk\controller\UserController.class
+zk\entity\Nullifier.class
+zk\repository\UserRepo.class

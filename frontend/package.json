@@ -1,0 +1,19 @@
+{
+  "name": "zk-login-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "big-integer": "^1.6.52",
+    "circomlibjs": "^0.0.8",
+    "next": "^13.4.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "snarkjs": "^0.7.6"
+  }
+}

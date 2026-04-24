@@ -1,0 +1,15 @@
+server:
+  port: 8081
+spring:
+  datasource:
+    url: jdbc:mysql://192.168.0.14:3306/zklogin
+    username: myuser
+    password: mypass
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+zk:
+  verifier-url: http://localhost:5000/verify
+# Keycloak config removed — backend no longer exchanges tokens

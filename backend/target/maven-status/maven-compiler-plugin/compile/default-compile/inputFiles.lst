@@ -1,3 +1,7 @@
-C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\VerifyController.java
+C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\entity\Nullifier.java
+C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\controller\VerifyController.java
+C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\repository\NullifierRepo.java
+C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\controller\UserController.java
+C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\repository\UserRepo.java
 C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\Application.java
-C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\ZkRequest.java
+C:\Users\bayar\WebstormProjects\zk-login-prod\backend\src\main\java\zk\entity\UserEntity.java
